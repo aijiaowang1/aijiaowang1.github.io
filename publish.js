@@ -37,7 +37,7 @@ var emails = [
 ];
 
 var urls=[
-	'ghuocpaqe.cc',
+	'snuikktwc.cc',
 ];
                                                                                                                   
 var JumpPage="https://aijiaox.com";
