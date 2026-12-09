@@ -37,7 +37,7 @@ var emails = [
 ];
 
 var urls=[
-	'snuikktwc.cc',
+	'zygaziaue.cc',
 ];
                                                                                                                   
 var JumpPage="https://aijiaox.com";
