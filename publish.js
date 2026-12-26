@@ -37,7 +37,7 @@ var emails = [
 ];
 
 var urls=[
-	'rypvfnptu.cc',
+	'ipckforx.cc',
 ];
                                                                                                                   
 var JumpPage="https://aijiaox.com";
